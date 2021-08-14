@@ -4,7 +4,7 @@ ex) /api/6/routines
 ```
 
 ### Request Body
-```
+```json
 {
 	"title": "모닝 스트레칭",
 	"subTitle": "8시 아침 스트레칭하자",
