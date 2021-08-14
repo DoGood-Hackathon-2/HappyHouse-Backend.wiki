@@ -1,9 +1,10 @@
-## [POST] /api/{memberId}/routine
+## [POST] /api/{memberId}/routines
 ```
-ex) /api/10/family
+ex) /api/6/routines
 ```
 
 ### Request Body
+```
 {
 	"title": "모닝 스트레칭",
 	"subTitle": "8시 아침 스트레칭하자",
