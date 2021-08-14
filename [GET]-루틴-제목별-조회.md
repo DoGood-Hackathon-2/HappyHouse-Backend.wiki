@@ -2,6 +2,12 @@
 ```
 ex) {base_url}/api/6/routines
 ```
+### Request Body
+```json
+{
+    "title": "아침밥 챙겨먹기"
+}
+```
 
 ### Response Body
 ```json
