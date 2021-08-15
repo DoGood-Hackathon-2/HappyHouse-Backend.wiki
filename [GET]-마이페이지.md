@@ -129,7 +129,7 @@ ex) {base_url}/api/6/mypage
                 },
                 {
                     "id": 23,
-                    "title": "달이 간식주기",
+                    "title": "마음이 간식주기",
                     "subTitle": "간식 주고 1시간 후에 산책 잊지마",
                     "requesterImage": "fjafefaj.png",
                     "date": "2021-08-08",
