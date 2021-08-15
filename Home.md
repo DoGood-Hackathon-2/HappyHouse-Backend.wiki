@@ -1,8 +1,7 @@
-- 구성원 등록
+- [[PATCH] 가족 그룹 참여 - 이미지, 닉네임 설정](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BPATCH%5D-%EA%B0%80%EC%A1%B1-%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0)
 - [[GET] 가족 구성원 조회](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BGET%5D-%EA%B0%80%EC%A1%B1-%EA%B5%AC%EC%84%B1%EC%9B%90-%EC%A1%B0%ED%9A%8C) 
 - [[GET] 루틴 상세 조회](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BGET%5D-%EB%A3%A8%ED%8B%B4-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)  
 - [[GET] 루틴 제목별 조회(회상)](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BGET%5D-%EB%A3%A8%ED%8B%B4-%EC%A0%9C%EB%AA%A9%EB%B3%84-%EC%A1%B0%ED%9A%8C)
 - [[POST] 루틴 등록](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BPOST%5D-%EB%A3%A8%ED%8B%B4-%EB%93%B1%EB%A1%9D)
 - [[POST] 루틴 실행](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BPOST%5D-%EB%A3%A8%ED%8B%B4-%EC%8B%A4%ED%96%89)
 - [[GET] 마이페이지](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
-- [[PATCH] 가족 그룹 참여 - 이미지, 닉네임 설정](https://github.com/DoGood-Hackathon-2/HappyHouse-Backend/wiki/%5BPATCH%5D-%EA%B0%80%EC%A1%B1-%EA%B7%B8%EB%A3%B9-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0)
