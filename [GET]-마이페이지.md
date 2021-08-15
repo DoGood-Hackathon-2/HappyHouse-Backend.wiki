@@ -10,7 +10,7 @@ ex) {base_url}/api/6/mypage
     "data": {
         "familyName": "큐트하우스",
         "nickname": "나",
-        "routineRate": 9,
+        "routineRate": 8,
         "memberList": [
             {
                 "id": 4,
@@ -24,28 +24,12 @@ ex) {base_url}/api/6/mypage
             },
             {
                 "id": 6,
-                "nickname": "아들1",
-                "image": "fjafefaj.png"
+                "nickname": "아들선",
+                "image": "son.png"
             }
         ],
         "routine": {
             "repeatList": [
-                {
-                    "id": 16,
-                    "title": "3분 산책",
-                    "subTitle": "산책하자 엄마",
-                    "requesterImage": "fjafefaj.png",
-                    "date": "2021-07-03",
-                    "dayList": [
-                        2,
-                        3
-                    ],
-                    "time": "23:59:59",
-                    "memberList": [
-                        null,
-                        "fjafefaj.png"
-                    ]
-                },
                 {
                     "id": 17,
                     "title": "3분 산책",
@@ -60,14 +44,14 @@ ex) {base_url}/api/6/mypage
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 },
                 {
                     "id": 19,
-                    "title": "3분 산책",
-                    "subTitle": "산책하자 엄마",
-                    "requesterImage": "fjafefaj.png",
+                    "title": "아침밥 챙겨먹기",
+                    "subTitle": "아침밥 챙겨 먹자",
+                    "requesterImage": "son.png",
                     "date": "2021-08-08",
                     "dayList": [
                         2,
@@ -77,14 +61,14 @@ ex) {base_url}/api/6/mypage
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 },
                 {
                     "id": 20,
-                    "title": "3분 산책",
-                    "subTitle": "산책하자 엄마",
-                    "requesterImage": "fjafefaj.png",
+                    "title": "아침밥 챙겨먹기",
+                    "subTitle": "아침밥 챙겨 먹자",
+                    "requesterImage": "son.png",
                     "date": "2021-08-03",
                     "dayList": [
                         2
@@ -93,14 +77,14 @@ ex) {base_url}/api/6/mypage
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 },
                 {
                     "id": 25,
                     "title": "모닝 스트레칭",
                     "subTitle": "8시 아침 스트레칭하자",
-                    "requesterImage": "fjafefaj.png",
+                    "requesterImage": "son.png",
                     "date": "2021-08-15",
                     "dayList": [
                         1,
@@ -110,7 +94,7 @@ ex) {base_url}/api/6/mypage
                     "time": "08:10:00",
                     "memberList": [
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 }
             ],
@@ -118,15 +102,15 @@ ex) {base_url}/api/6/mypage
                 {
                     "id": 21,
                     "title": "3분 산책",
-                    "subTitle": "산책하자 엄마",
-                    "requesterImage": "fjafefaj.png",
+                    "subTitle": "산책하자~_~",
+                    "requesterImage": "son.png",
                     "date": "2021-08-08",
                     "dayList": null,
                     "time": "23:59:59",
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 },
                 {
@@ -140,7 +124,7 @@ ex) {base_url}/api/6/mypage
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 },
                 {
@@ -154,21 +138,21 @@ ex) {base_url}/api/6/mypage
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 },
                 {
                     "id": 24,
                     "title": "3분 산책",
                     "subTitle": "산책하자 엄마",
-                    "requesterImage": "fjafefaj.png",
+                    "requesterImage": "son.png",
                     "date": "2021-08-08",
                     "dayList": null,
                     "time": "23:59:59",
                     "memberList": [
                         "fjafefaj.png",
                         "fjafefaj.png",
-                        "fjafefaj.png"
+                        "son.png"
                     ]
                 }
             ]
